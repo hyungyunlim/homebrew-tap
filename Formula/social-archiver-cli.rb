@@ -1,18 +1,18 @@
 class SocialArchiverCli < Formula
   desc "Archive web and social content from your terminal"
   homepage "https://github.com/hyungyunlim/obsidian-social-archiver-releases"
-  version "0.2.3"
+  version "0.2.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hyungyunlim/obsidian-social-archiver-releases/releases/download/cli-v0.2.3/social-archiver-cli_0.2.3_darwin_arm64.zip"
-      sha256 "929c7dd341094335dbf634cefdac9a19a9ea62c28651390f75dee7920c2af128"
+      url "https://github.com/hyungyunlim/obsidian-social-archiver-releases/releases/download/cli-v0.2.4/social-archiver-cli_0.2.4_darwin_arm64.zip"
+      sha256 "184f86682c649b6ed80c76d2967dda955d050112af43dbfeb26ff6644dbc5f0c"
     end
 
     on_intel do
-      url "https://github.com/hyungyunlim/obsidian-social-archiver-releases/releases/download/cli-v0.2.3/social-archiver-cli_0.2.3_darwin_x64.zip"
-      sha256 "322a8a82968edd88d395b529eb4ed83ddc9d74de0dee20d544a3e2a6a7cc6cd9"
+      url "https://github.com/hyungyunlim/obsidian-social-archiver-releases/releases/download/cli-v0.2.4/social-archiver-cli_0.2.4_darwin_x64.zip"
+      sha256 "31e903eed5ba7a9be3e3d1f0a23ad9f9517bc0ad10810998bf4c543fa193e5a6"
     end
   end
 
@@ -20,8 +20,8 @@ class SocialArchiverCli < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/hyungyunlim/obsidian-social-archiver-releases/releases/download/cli-v0.2.3/social-archiver-cli_0.2.3_linux_x64.tar.gz"
-      sha256 "ed209c2306a950ab5e82f6c363fcdcb631ea9907901ce04be9815c983db936c9"
+      url "https://github.com/hyungyunlim/obsidian-social-archiver-releases/releases/download/cli-v0.2.4/social-archiver-cli_0.2.4_linux_x64.tar.gz"
+      sha256 "f5dcfc704d8c2fa794eb027eecad1d9a081d78ce0238aba97b296431ca68d4b0"
     end
   end
 
